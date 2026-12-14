@@ -35,6 +35,17 @@ const destaques = [
       { src: '/images/showradar-minhagrade.png', alt: 'Minha Grade no ShowRadar', label: 'Minha Grade' },
     ],
   },
+  {
+    id: 'acheaquiro',
+    title: 'Ache Aqui',
+    highlight: 'RO',
+    desc: 'O guia de profissionais e comércios de Rio das Ostras. O morador busca por categoria ou bairro e fala direto pelo WhatsApp, sem cadastro. Anunciantes, representantes e administração têm cada um a sua área, com planos, pagamentos e comissões.',
+    url: 'https://acheaquiro.com.br',
+    urlLabel: 'acheaquiro.com.br',
+    logo: '/images/acheaquiro-logo.svg',
+    screenshot: '/images/acheaquiro-inicio.jpg',
+    screenshotAlt: 'Página inicial do Ache Aqui RO',
+  },
 ];
 
 const ServicesShowcase = () => {
